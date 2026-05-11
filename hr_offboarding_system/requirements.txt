@@ -1,0 +1,10 @@
+﻿asgiref==3.11.1
+Brotli==1.1.0
+Django==6.0.3
+django-environ==0.13.0
+gunicorn==23.0.0
+psycopg[binary]==3.2.13
+pypdf==6.9.2
+sqlparse==0.5.5
+tzdata==2026.1
+whitenoise[brotli]==6.11.0
